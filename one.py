@@ -2,4 +2,4 @@ print("Hello")
 def ok():
     print("hi")
 
-print(200)
+print(100, "Sivaram the legend")
