@@ -2,4 +2,4 @@ print("Hello")
 def ok():
     print("hi")
 
-print(100)
+print(200)

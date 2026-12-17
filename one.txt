@@ -17,3 +17,22 @@ pull latest
 git pull origin main
 git pull repo-alias-name branch-name
 
+
+
+
+how to manage conflicts:
+
+git switch main
+git add one.py
+git commit -m "Base code on main"
+git push
+after the base code is on main:
+
+
+now switch to the another branch , here it is feature
+
+git switch feature
+git merge main
+
+
+
